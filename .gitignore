@@ -1,0 +1,4 @@
+myfold/
+__pycache__/
+*.pyc
+.env
